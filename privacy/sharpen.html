@@ -11,7 +11,7 @@
 </head>
 <body>
 <h1>Sharpen Privacy Policy</h1>
-<p class="muted">Wolf &amp; Crow LLC · Last updated December 8, 2026</p>
+<p class="muted">Wolf &amp; Crow LLC · Last updated December 9, 2026</p>
 
 <p>Sharpen works without an account. Signing in is optional, and Wolf &amp; Crow LLC never sells personal information
 or uses it for ads.</p>
@@ -23,8 +23,13 @@ deletes them.</p>
 <h2>AI features</h2>
 <p>Talking points, quizzes, custom journeys and answers to Bible questions (the Ask feature) are made by the AI built
 into your phone when it has one. Otherwise your sermon notes, the sermon's title and Bible passage, your journey topic,
-or your Bible question is sent to OpenRouter, through a Wolf &amp; Crow server on Cloudflare, to generate them.
-Nothing is stored on that server. Sharpen does not use your microphone.</p>
+or your Bible question is sent through a Wolf &amp; Crow server on Cloudflare to Google Gemini (or, as a backup,
+OpenRouter) to generate them. These requests are not stored on that server. Google's free Gemini service may use
+requests to improve its products, so don't put private information in a question or notes.</p>
+<p><b>Sermon video guides.</b> When your church is connected, the Sharpen server asks Google Gemini to watch the church's
+public YouTube sermon video and write a guide from it. The guide and the church's YouTube channel ID are saved on
+Wolf &amp; Crow's Firebase database so everyone at that church gets the same guide. No personal information is part of
+this. Sharpen does not use your microphone.</p>
 
 <h2>Services the app connects to</h2>
 <ul>
