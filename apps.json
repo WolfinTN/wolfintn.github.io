@@ -2,7 +2,7 @@
     "studio": "Wolf & Crow LLC",
     "story": "Wolf & Crow is where my passions become apps. Every app here began with something I genuinely care about: a hard week that needs a win, the mystery of lucid dreaming, the thrill of finding a rare antique, the men and women who wear the badge, and a mind that would rather grow than scroll.\n\nMy faith is at the heart of who I am, so you'll find Christian elements woven into some of these apps: a verse, a reflection, a reminder of hope. They're always offered, never forced.\n\nI build every app with one goal: to make someone's day a little better. Thank you for being here.\n\n— Rob, Wolf & Crow LLC",
     "feedbackUrl": "",
-    "storeUrl": "https://play.google.com/store/apps/developer?id=Wolf+%26+Crow+LLC",
+    "storeUrl": "https://play.google.com/store/apps/developer?id=Wolf+%26+Crow",
     "apps": [
         {
             "name": "Daily Bread: Feed Your Mind",
@@ -219,6 +219,31 @@
                 "Caution areas come from reported incidents and your own marks, never from who lives somewhere.",
                 "Your zones and Crows stay on your phone. Shared reports carry no name and fade after 7 days.",
                 "A planning aid, not a guarantee. In an emergency, call 911."
+            ]
+        },
+        {
+            "name": "Rewind 96",
+            "tagline": "Dial up, sign on, and rewind to the 90s.",
+            "description": "A 90s home computer you boot into: chat with buddies who talk back, flip through music videos, play the arcade and share what it was like growing up in the 90s.",
+            "package": "com.wolfandcrow.rewind96",
+            "latestVersion": "1.0",
+            "icon": "icons/rewind96.png",
+            "color": "#0A7F7A",
+            "status": "coming_soon",
+            "webUrl": "",
+            "downloadUrl": "",
+            "features": [
+                "BuddyChat: a 90s messenger with buddies who talk back",
+                "Channel 96: official 90s music videos and Saturday-morning shows",
+                "Night Mall, Byte Worm and more original arcade games",
+                "Remember When: 90s stories, plus a place for your own"
+            ],
+            "screenshots": [],
+            "privacy": "legal/rewind-96-privacy.html",
+            "goodToKnow": [
+                "Everything in Rewind 96 is original or plays from official YouTube channels.",
+                "No account. Your buddies, stories and scores stay on your phone.",
+                "Live buddy chat uses the AI built into newer phones; other phones get scripted buddies."
             ]
         }
     ],
