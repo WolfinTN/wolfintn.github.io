@@ -5,6 +5,36 @@
   "storeUrl": "https://play.google.com/store/apps/developer?id=Wolf+%26+Crow",
   "apps": [
     {
+      "name": "Sharpen: Bible Journeys & Quiz",
+      "tagline": "Iron sharpens iron.",
+      "description": "Bible journeys, quizzes and duels with friends. Walk through the Bible one stop at a time, keep Sunday's sermon going all week, and sharpen each other in groups.",
+      "package": "com.wolfandcrow.sharpen",
+      "icon": "icons/sharpen.png",
+      "color": "#C9A24A",
+      "status": "live",
+      "webUrl": "",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.wolfandcrow.sharpen",
+      "features": [
+        "Bible journeys with videos, quizzes and character cards",
+        "This Week: your church's sermon turned into talking points and a quiz",
+        "Daily five-question challenge and streaks",
+        "Friends, groups and Bible duels"
+      ],
+      "screenshots": [
+        "screens/sharpen/1.jpg",
+        "screens/sharpen/2.jpg",
+        "screens/sharpen/3.jpg",
+        "screens/sharpen/4.jpg",
+        "screens/sharpen/5.jpg"
+      ],
+      "privacy": "privacy/sharpen.html",
+      "goodToKnow": [
+        "Read the whole Bible in the World English Bible or King James Version, saved for offline.",
+        "Fellowship and AI features are for adults 18+.",
+        "Only friends and groups you choose can see your activity."
+      ]
+    },
+    {
       "name": "Daily Bread: Feed Your Mind",
       "tagline": "Micro-learning that feeds your mind, not the scroll.",
       "description": "Micro-learning for your faith and mind: bite-sized lessons on faith, Stoicism, philosophy and any topic you add, each paired with a Bible verse and a reflection. Built to replace the scroll.",
@@ -30,6 +60,29 @@
         "Some lessons are written by AI. Tap Report on any that seem wrong and it's removed and reviewed.",
         "Scripture is quoted from public-domain translations; modern ones open on Bible Gateway.",
         "Your notes and progress stay on your phone."
+      ]
+    },
+    {
+      "name": "Deadwood: 500 Rummy",
+      "tagline": "Keep score. Settle the rivalry.",
+      "description": "A 500 Rummy scorekeeper and online card game with an Old West saloon feel. Tap the cards to count points, save your house rules, and play online with family and friends by room code.",
+      "package": "com.wolfandcrow.rummy500",
+      "icon": "icons/deadwood.png",
+      "color": "#8C2A1C",
+      "status": "coming_soon",
+      "webUrl": "",
+      "downloadUrl": "",
+      "features": [
+        "Tap cards to count each hand's points",
+        "House rules for every way your family plays",
+        "Online tables with friends by room code, no accounts",
+        "Rivalry stats, records and head-to-head"
+      ],
+      "screenshots": [],
+      "privacy": "privacy/deadwood.html",
+      "goodToKnow": [
+        "Scorekeeping stays on your phone.",
+        "Online tables are deleted after 24 hours with no activity."
       ]
     },
     {
