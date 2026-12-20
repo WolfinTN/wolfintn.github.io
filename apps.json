@@ -36,7 +36,7 @@
       "name": "Ironroot: Sober Day Counter",
       "tagline": "Stay rooted. Stay sober.",
       "description": "Ironroot keeps you grounded in recovery: count every sober day, celebrate milestones, ride out cravings with calming tools and recovery videos, and reach your support people in one tap. Private by design, your tracking stays on your phone.",
-      "package": "com.sobertracker.app",
+      "package": "com.wolfcrow.ironroot",
       "latestVersion": "7.13.0",
       "icon": "icons/sobertracker.png",
       "color": "#E5B95A",
