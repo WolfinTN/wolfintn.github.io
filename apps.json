@@ -43,7 +43,7 @@
       "webUrl": "https://wolfintn.github.io/dailybread-web/",
       "icon": "icons/dailybread.png",
       "color": "#2F6B55",
-      "status": "coming_soon",
+      "status": "live",
       "downloadUrl": "",
       "features": [
         "Bite-sized lessons in faith, Stoicism and philosophy",
@@ -240,7 +240,7 @@
       "latestVersion": "0.2.3",
       "icon": "icons/luciddream.png",
       "color": "#3D2350",
-      "status": "coming_soon",
+      "status": "live",
       "webUrl": "",
       "downloadUrl": "",
       "features": [
