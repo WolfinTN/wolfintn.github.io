@@ -301,7 +301,16 @@
         "Night Mall, Byte Worm and more original arcade games",
         "Remember When: 90s stories, plus a place for your own"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "screens/rewind96/1.jpg",
+        "screens/rewind96/2.jpg",
+        "screens/rewind96/3.jpg",
+        "screens/rewind96/4.jpg",
+        "screens/rewind96/5.jpg",
+        "screens/rewind96/6.jpg",
+        "screens/rewind96/7.jpg",
+        "screens/rewind96/8.jpg"
+      ],
       "privacy": "legal/rewind-96-privacy.html",
       "goodToKnow": [
         "Everything in Rewind 96 is original or plays from official YouTube channels.",
@@ -326,7 +335,12 @@
         "Weekly plans, routines, cardio and rest-day guides",
         "Progress charts, PRs and a community to share workouts"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "screens/lycan/1.jpg",
+        "screens/lycan/2.jpg",
+        "screens/lycan/3.jpg",
+        "screens/lycan/4.jpg"
+      ],
       "privacy": "legal/lycan-privacy.html",
       "goodToKnow": [
         "Free 30-day trial, then $1.99 a month. History stays viewable without a subscription.",
@@ -351,13 +365,23 @@
         "Pray in battle to call great animals, and the Wolf and the Crow",
         "Side adventures and companions who join your party"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "screens/lumara/1.jpg",
+        "screens/lumara/2.jpg",
+        "screens/lumara/3.jpg",
+        "screens/lumara/4.jpg",
+        "screens/lumara/5.jpg",
+        "screens/lumara/6.jpg",
+        "screens/lumara/7.jpg",
+        "screens/lumara/8.jpg"
+      ],
       "privacy": "legal/lumara-privacy.html",
       "goodToKnow": [
         "Plays fully offline. No account and no ads.",
         "Your saved game stays on your phone.",
         "Music and art credits are in Settings → Licenses."
-      ]
+      ],
+      "wideShots": true
     }
   ],
   "contactEmail": "wolf.crow.tn.llc@gmail.com",

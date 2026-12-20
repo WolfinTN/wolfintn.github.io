@@ -37,7 +37,8 @@
   .good { font-size:13px; color:var(--muted); margin:0 0 14px; padding-left:18px; }
   #lb { position:fixed; inset:0; background:rgba(0,0,0,.9); display:none; align-items:center; justify-content:center; z-index:9; cursor:zoom-out; }
   #lb img { max-width:94vw; max-height:94vh; border-radius:12px; }
-  @media (max-width:520px) { .media > * { height:300px; } .media video, .media img { width:169px; } }
+  .media.wide img { width:auto; aspect-ratio:16/9; height:270px; }
+  @media (max-width:520px) { .media > * { height:300px; } .media video, .media img { width:169px; } .media.wide img { width:auto; height:190px; } }
   footer { margin-top:56px; color:var(--muted); font-size:14px; text-align:center; }
 </style>
 </head>
@@ -85,7 +86,7 @@
       el.querySelector('.desc').textContent = a.description || '';
       const linksEl = el.querySelector('.links');
       if (shots.length || a.video) {
-        const m = document.createElement('div'); m.className = 'media';
+        const m = document.createElement('div'); m.className = a.wideShots ? 'media wide' : 'media';
         if (a.video) { const v = document.createElement('video'); v.src = a.video; v.controls = true; v.preload = 'none'; v.playsInline = true; if (a.poster) v.poster = a.poster; m.appendChild(v); }
         shots.forEach((src, i) => { const im = document.createElement('img'); im.src = src; im.loading = 'lazy'; im.alt = a.name + ' screenshot ' + (i + 1); im.onclick = () => { lb.querySelector('img').src = src; lb.style.display = 'flex'; }; m.appendChild(im); });
         el.insertBefore(m, linksEl);
