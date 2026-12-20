@@ -37,27 +37,37 @@
       "tagline": "Stay rooted. Stay sober.",
       "description": "Ironroot keeps you grounded in recovery: count every sober day, celebrate milestones, ride out cravings with calming tools and recovery videos, and reach your support people in one tap. Private by design, your tracking stays on your phone.",
       "package": "com.wolfcrow.ironroot",
-      "latestVersion": "7.13.0",
+      "latestVersion": "7.13.1",
       "icon": "icons/sobertracker.png",
       "color": "#E5B95A",
       "status": "coming_soon",
       "webUrl": "",
       "downloadUrl": "",
       "features": [
-        "Sober day counter with milestone celebrations",
-        "Reach your support people in one tap",
-        "Your tracking data stays on your phone"
+        "Sober day counter with milestone rewards",
+        "\"I need support right now\": your people and 988 in one tap",
+        "A calm AI companion for hard moments",
+        "Mood check-ins, progress calendar and daily quests",
+        "Calm nature sounds, recovery videos and a video journal"
       ],
       "screenshots": [
-        "screens/sobertracker/1.jpg",
-        "screens/sobertracker/2.jpg"
+        "screens/ironroot/1.jpg",
+        "screens/ironroot/2.jpg",
+        "screens/ironroot/3.jpg",
+        "screens/ironroot/4.jpg",
+        "screens/ironroot/5.jpg",
+        "screens/ironroot/6.jpg",
+        "screens/ironroot/7.jpg",
+        "screens/ironroot/8.jpg"
       ],
       "privacy": "legal/sober-tracker-privacy.html",
       "goodToKnow": [
         "A support tool, not medical treatment. In a crisis, call or text 988.",
-        "Your tracking, journal and contacts stay on your phone.",
-        "AI chat runs through a secure server, and any reply can be reported in the app."
-      ]
+        "No account. Your tracking, journal and contacts stay on your phone.",
+        "AI chat goes through our server to providers that don't store or train on your messages, and any reply can be reported."
+      ],
+      "video": "screens/ironroot/promo.mp4",
+      "poster": "screens/ironroot/poster.jpg"
     },
     {
       "name": "Last Stand",

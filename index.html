@@ -20,13 +20,24 @@
   .apps { display:grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap:16px; }
   .app { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; display:flex; flex-direction:column; }
   .app .top { display:flex; gap:12px; align-items:center; }
-  .app img { width:52px; height:52px; border-radius:12px; flex:none; }
+  .app .top img { width:52px; height:52px; border-radius:12px; flex:none; }
   .app h3 { margin:0; font-size:17px; font-weight:normal; color:var(--text); }
   .app .tag { color:var(--muted); font-size:14px; margin:0; }
   .app p.desc { font-size:14.5px; margin:12px 0 14px; flex:1; }
   .links { display:flex; gap:14px; flex-wrap:wrap; font-size:14px; }
   a { color:var(--silver); }
   .play { background:var(--silver); color:#0B0B0D; text-decoration:none; padding:6px 12px; border-radius:999px; }
+  .app.featured { grid-column: 1 / -1; }
+  .app ul.feat { margin:0 0 14px; padding-left:18px; font-size:14.5px; color:var(--text); }
+  .app ul.feat li { margin:2px 0; }
+  .media { display:flex; gap:10px; overflow-x:auto; padding:4px 0 10px; margin:0 0 14px; scroll-snap-type:x mandatory; }
+  .media > * { flex:none; height:340px; border-radius:12px; border:1px solid var(--line); scroll-snap-align:start; background:#000; }
+  .media img { cursor:zoom-in; width:191px; object-fit:cover; }
+  .media video { width:191px; object-fit:cover; }
+  .good { font-size:13px; color:var(--muted); margin:0 0 14px; padding-left:18px; }
+  #lb { position:fixed; inset:0; background:rgba(0,0,0,.9); display:none; align-items:center; justify-content:center; z-index:9; cursor:zoom-out; }
+  #lb img { max-width:94vw; max-height:94vh; border-radius:12px; }
+  @media (max-width:520px) { .media > * { height:300px; } .media video, .media img { width:169px; } }
   footer { margin-top:56px; color:var(--muted); font-size:14px; text-align:center; }
 </style>
 </head>
@@ -48,9 +59,11 @@
   <h2>Contact</h2>
   <p>Questions, feedback or a problem with an app: <a href="mailto:wolf.crow.tn.llc@gmail.com?subject=Feedback%20for%20Wolf%20%26%20Crow">wolf.crow.tn.llc@gmail.com</a></p>
 
+  <div id="lb"><img alt=""></div>
   <footer>&copy; <span id="yr">2026</span> Wolf &amp; Crow LLC, Tennessee. All rights reserved.</footer>
 </div>
 <script>
+  const lb = document.getElementById('lb'); lb.onclick = () => { lb.style.display = 'none'; };
   document.getElementById('yr').textContent = new Date().getFullYear();
   fetch('apps.json?t=' + Date.now()).then(r => r.json()).then(d => {
     document.getElementById('story').textContent = d.story || '';
@@ -61,6 +74,8 @@
       el.className = 'app';
       const play = a.downloadUrl || ('https://play.google.com/store/apps/details?id=' + encodeURIComponent(a.package));
       const icon = /^https?:/.test(a.icon || '') ? a.icon : (a.icon || '');
+      const shots = a.screenshots || [];
+      if (shots.length || a.video) el.classList.add('featured');
       el.innerHTML =
         '<div class="top"><img alt=""><div><h3></h3><p class="tag"></p></div></div>' +
         '<p class="desc"></p><div class="links"></div>';
@@ -68,6 +83,23 @@
       el.querySelector('h3').textContent = a.name;
       el.querySelector('.tag').textContent = a.tagline || '';
       el.querySelector('.desc').textContent = a.description || '';
+      const linksEl = el.querySelector('.links');
+      if (shots.length || a.video) {
+        const m = document.createElement('div'); m.className = 'media';
+        if (a.video) { const v = document.createElement('video'); v.src = a.video; v.controls = true; v.preload = 'none'; v.playsInline = true; if (a.poster) v.poster = a.poster; m.appendChild(v); }
+        shots.forEach((src, i) => { const im = document.createElement('img'); im.src = src; im.loading = 'lazy'; im.alt = a.name + ' screenshot ' + (i + 1); im.onclick = () => { lb.querySelector('img').src = src; lb.style.display = 'flex'; }; m.appendChild(im); });
+        el.insertBefore(m, linksEl);
+      }
+      if (shots.length && (a.features || []).length) {
+        const ul = document.createElement('ul'); ul.className = 'feat';
+        a.features.forEach(f => { const li = document.createElement('li'); li.textContent = f; ul.appendChild(li); });
+        el.insertBefore(ul, linksEl);
+      }
+      if (shots.length && (a.goodToKnow || []).length) {
+        const ul = document.createElement('ul'); ul.className = 'good';
+        a.goodToKnow.forEach(f => { const li = document.createElement('li'); li.textContent = f; ul.appendChild(li); });
+        el.insertBefore(ul, linksEl);
+      }
       const links = el.querySelector('.links');
       const add = (text, href, cls) => { const l = document.createElement('a'); l.textContent = text; l.href = href; if (cls) l.className = cls; links.appendChild(l); };
       if (a.status === 'coming_soon') { const s = document.createElement('span'); s.textContent = 'Coming soon'; links.appendChild(s); }
