@@ -51,8 +51,11 @@
   </header>
   <p class="story" id="story"></p>
 
-  <h2>Our apps</h2>
+  <h2>Available now</h2>
   <div class="apps" id="apps"><noscript>Our apps are listed on <a href="https://play.google.com/store/apps/developer?id=Wolf+%26+Crow">Google Play</a>.</noscript></div>
+
+  <h2 id="soonHead" style="display:none">Coming soon</h2>
+  <div class="apps" id="soon"></div>
 
   <h2>Privacy</h2>
   <p>Each app has its own privacy policy, linked with the app above. The Wolf &amp; Crow hub app's policy is <a href="privacy/wolf-crow.html">here</a>. Timeworn members can <a href="timeworn/delete-account.html">delete their account</a> at any time.</p>
@@ -69,8 +72,13 @@
   fetch('apps.json?t=' + Date.now()).then(r => r.json()).then(d => {
     document.getElementById('story').textContent = d.story || '';
     const box = document.getElementById('apps');
+    const soonBox = document.getElementById('soon');
     box.innerHTML = '';
-    (d.apps || []).filter(a => a.status !== 'hidden').forEach(a => {
+    const shown = (d.apps || []).filter(a => a.status !== 'hidden');
+    const live = shown.filter(a => a.status !== 'coming_soon');
+    const soon = shown.filter(a => a.status === 'coming_soon');
+    if (soon.length) document.getElementById('soonHead').style.display = '';
+    live.concat(soon).forEach(a => {
       const el = document.createElement('div');
       el.className = 'app';
       const play = a.downloadUrl || ('https://play.google.com/store/apps/details?id=' + encodeURIComponent(a.package));
@@ -107,7 +115,7 @@
       else add('Get it on Google Play', play, 'play');
       if (a.webUrl) add('Use on the web', a.webUrl);
       if (a.privacy) add('Privacy policy', 'privacy/' + (window.POLICY_FILES[a.package] || ''));
-      box.appendChild(el);
+      (a.status === 'coming_soon' ? soonBox : box).appendChild(el);
     });
   }).catch(() => {});
   // App package -> policy file on this site (see publish-site.sh)
