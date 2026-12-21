@@ -201,7 +201,9 @@
       ],
       "screenshots": [
         "screens/curioexchange/1.jpg",
-        "screens/curioexchange/2.jpg"
+        "screens/curioexchange/2.jpg",
+        "screens/curioexchange/3.jpg",
+        "screens/curioexchange/4.jpg"
       ],
       "privacy": "legal/curio-exchange-privacy.html",
       "goodToKnow": [
