@@ -34,11 +34,12 @@
   .media > * { flex:none; height:340px; border-radius:12px; border:1px solid var(--line); scroll-snap-align:start; background:#000; }
   .media img { cursor:zoom-in; width:191px; object-fit:cover; }
   .media video { width:191px; object-fit:cover; }
+  .media iframe.yt { width:auto; aspect-ratio:16/9; border:1px solid var(--line); }
   .good { font-size:13px; color:var(--muted); margin:0 0 14px; padding-left:18px; }
   #lb { position:fixed; inset:0; background:rgba(0,0,0,.9); display:none; align-items:center; justify-content:center; z-index:9; cursor:zoom-out; }
   #lb img { max-width:94vw; max-height:94vh; border-radius:12px; }
   .media.wide img { width:auto; aspect-ratio:16/9; height:270px; }
-  @media (max-width:520px) { .media > * { height:300px; } .media video, .media img { width:169px; } .media.wide img { width:auto; height:190px; } }
+  @media (max-width:520px) { .media > * { height:300px; } .media video, .media img { width:169px; } .media.wide img { width:auto; height:190px; } .media iframe.yt { height:190px; } }
   footer { margin-top:56px; color:var(--muted); font-size:14px; text-align:center; }
 </style>
 </head>
@@ -84,7 +85,8 @@
       const play = a.downloadUrl || ('https://play.google.com/store/apps/details?id=' + encodeURIComponent(a.package));
       const icon = /^https?:/.test(a.icon || '') ? a.icon : (a.icon || '');
       const shots = a.screenshots || [];
-      if (shots.length || a.video) el.classList.add('featured');
+      const hasMedia = shots.length || a.video || a.youtube;
+      if (hasMedia) el.classList.add('featured');
       el.innerHTML =
         '<div class="top"><img alt=""><div><h3></h3><p class="tag"></p></div></div>' +
         '<p class="desc"></p><div class="links"></div>';
@@ -93,18 +95,19 @@
       el.querySelector('.tag').textContent = a.tagline || '';
       el.querySelector('.desc').textContent = a.description || '';
       const linksEl = el.querySelector('.links');
-      if (shots.length || a.video) {
+      if (hasMedia) {
         const m = document.createElement('div'); m.className = a.wideShots ? 'media wide' : 'media';
+        if (a.youtube) { const f = document.createElement('iframe'); f.className = 'yt'; f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(a.youtube) + '?rel=0'; f.title = a.name + ' trailer'; f.loading = 'lazy'; f.allow = 'encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; m.appendChild(f); }
         if (a.video) { const v = document.createElement('video'); v.src = a.video; v.controls = true; v.preload = 'none'; v.playsInline = true; if (a.poster) v.poster = a.poster; m.appendChild(v); }
         shots.forEach((src, i) => { const im = document.createElement('img'); im.src = src; im.loading = 'lazy'; im.alt = a.name + ' screenshot ' + (i + 1); im.onclick = () => { lb.querySelector('img').src = src; lb.style.display = 'flex'; }; m.appendChild(im); });
         el.insertBefore(m, linksEl);
       }
-      if (shots.length && (a.features || []).length) {
+      if (hasMedia && (a.features || []).length) {
         const ul = document.createElement('ul'); ul.className = 'feat';
         a.features.forEach(f => { const li = document.createElement('li'); li.textContent = f; ul.appendChild(li); });
         el.insertBefore(ul, linksEl);
       }
-      if (shots.length && (a.goodToKnow || []).length) {
+      if (hasMedia && (a.goodToKnow || []).length) {
         const ul = document.createElement('ul'); ul.className = 'good';
         a.goodToKnow.forEach(f => { const li = document.createElement('li'); li.textContent = f; ul.appendChild(li); });
         el.insertBefore(ul, linksEl);
