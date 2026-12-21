@@ -78,7 +78,12 @@
         "Online tables with friends by room code, no accounts",
         "Rivalry stats, records and head-to-head"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb_XgqKp7i86soXnAqAQzdUBbrIu2LcOm41ACxuaC-gELaeoKmeq42NbxPrAW-9Y3iqecWPzrwE0p5cHZUf13bq0o96VbI=h900",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYpdXk_zR_dzmFJUjOeBv8Jzgjl5N9wKaBJzLXjzwAbUnkZVQITAr4zwrOWkCcYzBpghtw1A4z5mNA4UFKYhe4MbX4hGRgc=h900",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYTrLneymv984u5Ad50e6WZZg1047VvgQzQwrj4yWwJFHX51yJS1e8TMFMEuYEUN6vRxCKDKLTP3NMU-MUktVLpwJXYgdg=h900",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY2gbdlTGl7nFNqNIuuHeQjMWzXJaoJP-x0tUKYRyyDgoQO3a16y61P--beaEz-0P3r3n9eXpvcA4XrToV3y_oRDv03O4w=h900"
+      ],
       "privacy": "privacy/deadwood.html",
       "goodToKnow": [
         "Scorekeeping stays on your phone.",
