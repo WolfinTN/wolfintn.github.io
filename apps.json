@@ -190,7 +190,7 @@
       "latestVersion": "1.0",
       "icon": "icons/curioexchange.png",
       "color": "#7B2230",
-      "status": "coming_soon",
+      "status": "live",
       "webUrl": "",
       "downloadUrl": "",
       "features": [
@@ -362,7 +362,7 @@
       "latestVersion": "1.0.0",
       "icon": "icons/lumara.png",
       "color": "#E2C77A",
-      "status": "coming_soon",
+      "status": "live",
       "webUrl": "",
       "downloadUrl": "",
       "features": [
