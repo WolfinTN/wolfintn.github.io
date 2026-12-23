@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wolf &amp; Crow LLC</title>
 <meta name="description" content="Wolf & Crow LLC makes Android apps built around things worth caring about.">
+<link rel="canonical" href="https://wolfintn.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wolf &amp; Crow LLC">
+<meta property="og:title" content="Wolf &amp; Crow LLC | Android apps">
+<meta property="og:description" content="Android apps built around things worth caring about: learning, faith, fitness, antiques, games and dreams. Made in Tennessee.">
+<meta property="og:url" content="https://wolfintn.github.io/">
+<meta property="og:image" content="https://wolfintn.github.io/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Wolf &amp; Crow logo: a wolf and a crow in front of a full moon">
+<meta name="author" content="Wolf &amp; Crow LLC">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.png">
 <style>
   :root { --bg:#0B0B0D; --panel:#141418; --line:#26262D; --silver:#C9CED6; --text:#E6E8EC; --muted:#8C9099; }
@@ -116,7 +128,6 @@
       const add = (text, href, cls) => { const l = document.createElement('a'); l.textContent = text; l.href = href; if (cls) l.className = cls; links.appendChild(l); };
       if (a.status === 'coming_soon') { const s = document.createElement('span'); s.textContent = 'Coming soon'; links.appendChild(s); }
       else add('Get it on Google Play', play, 'play');
-      if (a.webUrl) add('Use on the web', a.webUrl);
       if (a.privacy) add('Privacy policy', 'privacy/' + (window.POLICY_FILES[a.package] || ''));
       (a.status === 'coming_soon' ? soonBox : box).appendChild(el);
     });
