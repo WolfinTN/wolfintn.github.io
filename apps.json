@@ -99,9 +99,9 @@
       "latestVersion": "7.13.1",
       "icon": "icons/sobertracker.png",
       "color": "#E5B95A",
-      "status": "coming_soon",
+      "status": "live",
       "webUrl": "",
-      "downloadUrl": "",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.wolfcrow.ironroot",
       "features": [
         "Sober day counter with milestone rewards",
         "\"I need support right now\": your people and 988 in one tap",
@@ -300,9 +300,9 @@
       "latestVersion": "1.0",
       "icon": "icons/rewind96.png",
       "color": "#0A7F7A",
-      "status": "coming_soon",
+      "status": "live",
       "webUrl": "",
-      "downloadUrl": "",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.wolfandcrow.rewind96",
       "features": [
         "BuddyChat: a 90s messenger with buddies who talk back",
         "Channel 96: official 90s music videos and Saturday-morning shows",
